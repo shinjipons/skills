@@ -1,16 +1,16 @@
 ---
-name: ship
+name: ship-code
 description: >
   Commit, push, open a pull request, wait for its CI checks, and merge it with
   the branch deleted on both sides once they pass. Only when the user types
-  /ship; typing it is the authorization to merge.
+  /ship-code; typing it is the authorization to merge.
 disable-model-invocation: true
 argument-hint: "[branch name]"
 ---
 
-# Ship
+# Ship code
 
-The user typed `/ship`. That is their standing authorization, for this one
+The user typed `/ship-code`. That is their standing authorization, for this one
 branch, to merge the pull request without asking again once CI is green. It
 does not authorize merging past a failing or cancelled check, a merge conflict,
 or a requested-changes review.
